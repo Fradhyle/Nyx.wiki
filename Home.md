@@ -1,1 +1,1 @@
-Welcome to the shiny-sniffle wiki!
+Welcome to the Nyx wiki!
